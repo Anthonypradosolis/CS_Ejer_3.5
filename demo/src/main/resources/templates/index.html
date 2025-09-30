@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chelsea FC - El Club</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚽ Chelsea Football Club</h1>
+            <p class="subtitle">The Pride of London • Fundado en 1905</p>
+            <p th:text="${fechaActual}"></p>
+        </header>
+        <p></p>
+        <div class="section">
+            <h2>📖 Historia del Club</h2>
+            <p>
+                El Chelsea Football Club fue fundado el 10 de marzo de 1905 en el pub The Rising Sun por 
+                Gus Mears. El club nació cuando Mears adquirió el estadio Stamford Bridge con la intención 
+                de convertirlo en un campo de fútbol. Inicialmente intentó alquilarlo al Fulham FC, pero 
+                al ser rechazado, decidió fundar su propio club.
+            </p>
+            
+            <div class="highlight">
+                <strong>Dato curioso:</strong> El nombre "Chelsea" fue elegido como alternativa a "Stamford Bridge FC", 
+                "London FC" y "Kensington FC". Se decidió por Chelsea debido a la cercanía del distrito.
+            </div>
+
+            <p>
+                Desde sus inicios humildes, el Chelsea ha evolucionado hasta convertirse en uno de los clubes 
+                más exitosos de Inglaterra y Europa. Los años dorados llegaron especialmente a partir de la 
+                década de 2000, con la llegada de Roman Abramovich como propietario en 2003, que transformó 
+                al club en una potencia mundial.
+            </p>
+        </div>
+        <div class="navigation">
+            <h2>🔗 Explora Más</h2>
+            <a href="/palmares" class="nav-link">Ver Palmarés Completo</a>
+            <a href="/galeria_fotos" class="nav-link">Ver Galería</a>
+            <a href="/enlaces_externos" class="nav-link">Enlaces Externos</a>
+        </div>
+    </div>
+</body>
+</html>

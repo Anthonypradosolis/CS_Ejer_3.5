@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div th:if="${nombreUsuario=='XXX'}">
+      <p>Bienvenido anonimo</p>
+    </div>
+    <div th:unless="${nombreUsuario=='XXX'}">
+      <p>Bienvenido <span th:text="${nombreUsuario}"></span> a mi pagina web</p>
+    </div>
+  </body>
+</html>
